@@ -1,7 +1,7 @@
 {
   "format": "no-ads-brain-rot-update",
-  "version": "1.8.2",
+  "version": "1.8.3",
   "file": "index.html",
-  "sha256": "f23f065bd72a153e36bf938ee6f31c72529c23c1bf66251aaa1696f025932fb8",
-  "notes": "런처 안내 문구 변경, 작은 화면 라이브러리 개선, 전체 게임 UI 및 안정성 보완."
+  "sha256": "8cb3988f4d2b044331ba758cc90cced0a15c3a74e683e02ca8710ccff09312ea",
+  "notes": "TEST 게임 3종 V1.2: 칵테일 그래픽·합체 개선, 부거킹 미로·이동 개선, 이중주차 승객 탑승·차량 정원 시스템."
 }
