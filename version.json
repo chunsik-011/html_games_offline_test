@@ -1,7 +1,7 @@
 {
   "format": "no-ads-brain-rot-update",
-  "version": "1.9.1",
+  "version": "1.9.2",
   "file": "index.html",
-  "sha256": "4591458b32ae58fb0126427eb99aae1f6eb2372fe31a15cfc017e9ec779d9454",
-  "notes": "신규 TEST 게임 7종 V1.1 추가. 저장 검증, 클리어·실패 복원, 터치·UI, 힌트, 막힘 판정, 안전핀 스테이지 개선. 총 13개 게임."
+  "sha256": "e7dc18afebeaafd4fe7362994de626b4594ca1261393370747d8b3c31b55f03a",
+  "notes": "도트의 민족 V1.2 TEST: 288~624개 픽셀, 대량 연쇄 파괴, 발사기 탄약 24~48개 및 파괴 연출 개선. 기존 스테이지 번호 유지, 진행 중인 픽셀 스테이지는 재시작."
 }
