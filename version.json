@@ -1,7 +1,7 @@
 {
   "format": "no-ads-brain-rot-update",
-  "version": "1.8.1",
+  "version": "1.8.2",
   "file": "index.html",
-  "sha256": "fc15686c87a1ddda702252ae4068840a0d5b02b0f57f4ad68f6d833697b5e0fd",
-  "notes": "게임 문의 문구 및 6개 게임 격자형 라이브러리, mid boobaya 성장 제한 개선."
+  "sha256": "f23f065bd72a153e36bf938ee6f31c72529c23c1bf66251aaa1696f025932fb8",
+  "notes": "런처 안내 문구 변경, 작은 화면 라이브러리 개선, 전체 게임 UI 및 안정성 보완."
 }
