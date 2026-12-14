@@ -1,7 +1,7 @@
 {
   "format": "no-ads-brain-rot-update",
-  "version": "1.8.0",
+  "version": "1.8.1",
   "file": "index.html",
-  "sha256": "540a37eed5fbe07e5786fcf57034b7a3d30fb631b493bd7cb87b75385de47b27",
-  "notes": "신규 TEST 게임 3종: 이모여기빨뚜하나요, 부거킹, 이중주차. UI 및 오류 개선."
+  "sha256": "fc15686c87a1ddda702252ae4068840a0d5b02b0f57f4ad68f6d833697b5e0fd",
+  "notes": "게임 문의 문구 및 6개 게임 격자형 라이브러리, mid boobaya 성장 제한 개선."
 }
