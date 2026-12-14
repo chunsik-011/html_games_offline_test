@@ -1,7 +1,7 @@
 {
   "format": "no-ads-brain-rot-update",
-  "version": "1.7.0",
+  "version": "1.8.0",
   "file": "index.html",
-  "sha256": "4b50b150466b0ef78057eb78c958573dba00f5b2e172de2450807d1e5c222275",
-  "notes": "mid boobaya V1.2 정식 추가: 캐논·레이저·플라즈마, 밀집 웨이브, 가로 스크롤 런처."
+  "sha256": "540a37eed5fbe07e5786fcf57034b7a3d30fb631b493bd7cb87b75385de47b27",
+  "notes": "신규 TEST 게임 3종: 이모여기빨뚜하나요, 부거킹, 이중주차. UI 및 오류 개선."
 }
