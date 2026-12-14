@@ -8,7 +8,9 @@
 저장 파일 내보내기/불러오기를 지원합니다.
 
 ## GitHub 업데이트 배포
-공개 저장소 `chunsik-011/html_games_offline_test`의 `main` 브랜치 루트에 `index.html`과 `version.json`을 함께 업로드합니다. 
+공개 저장소 `chunsik-011/html_games_offline_test`의 `main` 브랜치 루트에
+
+`index.html`과 `version.json`을 함께 업로드합니다. 
 
 새 배포 때 런처의 CURRENT_VERSION 및 version.json의 version을 증가시키고, 
 
