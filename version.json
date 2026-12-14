@@ -1,7 +1,7 @@
 {
   "format": "no-ads-brain-rot-update",
-  "version": "1.8.3",
+  "version": "1.9.1",
   "file": "index.html",
-  "sha256": "8cb3988f4d2b044331ba758cc90cced0a15c3a74e683e02ca8710ccff09312ea",
-  "notes": "TEST 게임 3종 V1.2: 칵테일 그래픽·합체 개선, 부거킹 미로·이동 개선, 이중주차 승객 탑승·차량 정원 시스템."
+  "sha256": "4591458b32ae58fb0126427eb99aae1f6eb2372fe31a15cfc017e9ec779d9454",
+  "notes": "신규 TEST 게임 7종 V1.1 추가. 저장 검증, 클리어·실패 복원, 터치·UI, 힌트, 막힘 판정, 안전핀 스테이지 개선. 총 13개 게임."
 }
