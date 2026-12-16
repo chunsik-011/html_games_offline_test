@@ -1,7 +1,7 @@
 {
   "format": "no-ads-brain-rot-update",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "file": "index.html",
-  "sha256": "90711a968766472cb43eb35f499f3e8286f535f4cdeee865d1b2ec2468bfd0cc",
-  "notes": "Frost Base: Frontier V6.0 별도 게임 추가 (14종). 기존 Frost Base V5.0 및 나머지 12게임 원본 그대로 유지. 독립 저장·선택 복사 지원. 개발 프리뷰."
+  "sha256": "892c83da5b76ca77582bbffbedb5e2f0089a35fe2f3cb21ae3b6299d3ee4b759",
+  "notes": "Frontier V6.0.1 모바일 렌더링 최적화: 스프라이트 캐시, 지형 캐시, 자동 해상도, 60Hz 이동, FPS 표시. 기존 13개 게임 및 세이브 유지. 개발 프리뷰."
 }
