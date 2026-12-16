@@ -1,7 +1,7 @@
 {
   "format": "no-ads-brain-rot-update",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "file": "index.html",
-  "sha256": "b6aac6d938b21e033e7b772a5c3e3730e7a0fd63759625c52bf2e43bbab314c8",
-  "notes": "Bottle of water V4.0: 기존 게임에 좌우 대형 목표병 및 5단계마다 양측 목표병 스테이지 추가. Frost Base V5.0: 자원·현금 운반, 고객 주문, 작업 안내 및 금광 시각화 개선. 기존 13게임 유지, APK 보류."
+  "sha256": "90711a968766472cb43eb35f499f3e8286f535f4cdeee865d1b2ec2468bfd0cc",
+  "notes": "Frost Base: Frontier V6.0 별도 게임 추가 (14종). 기존 Frost Base V5.0 및 나머지 12게임 원본 그대로 유지. 독립 저장·선택 복사 지원. 개발 프리뷰."
 }
